@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+        
+  <url>
+    <loc>https://soslifeinternacional.com/blog/r-ssia-e-bielorr-ssia-realizam-exerc-cios-militares--zapad-2025---eua-acompanham-de-perto</loc>
+    <news:news>
+      <news:publication>
+        <news:name>SOS Vida Internacional</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-16</news:publication_date>
+      <news:title>Rússia e Bielorrússia realizam exercícios militares – Zapad 2025; EUA acompanham de perto</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://soslifeinternacional.com/blog/v-deo-viral-mostra-jovens-errando-conta-simples--7---7---7---7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>SOS Vida Internacional</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-16</news:publication_date>
+      <news:title>Vídeo viral mostra jovens errando conta simples</news:title>
+    </news:news>
+  </url>
+
+</urlset>
